@@ -1,0 +1,14 @@
+# MISP runtime data (generated on first boot - do not commit)
+misp/files/
+misp/gnupg/
+misp/logs/
+misp/configs/
+misp/tmp/
+# python
+__pycache__/
+*.pyc
+
+# secrets / TLS (lab-only; generate your own - see misp/.env.example)
+misp/.env
+misp/.misp_key
+misp/ssl/*.pem
